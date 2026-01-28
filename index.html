@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>إلى مريومتي ❤️</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            background-color: #ffc0cb;
+            font-family: 'Cairo', sans-serif;
+            overflow-x: hidden;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+        }
+
+        /* القلوب المتحركة - أحمر عريض */
+        .heart {
+            position: fixed;
+            color: #d00000;
+            font-size: 30px;
+            font-weight: bold;
+            pointer-events: none;
+            z-index: 1;
+            animation: float linear infinite;
+        }
+
+        @keyframes float {
+            0% { transform: translate(0, 100vh) rotate(0deg); opacity: 1; }
+            100% { transform: translate(100px, -10vh) rotate(360deg); opacity: 0; }
+        }
+
+        .container {
+            text-align: center;
+            background: rgba(255, 255, 255, 0.4);
+            padding: 40px 20px;
+            border-radius: 30px;
+            backdrop-filter: blur(8px);
+            z-index: 10;
+            border: 3px solid white;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+            width: 85%;
+            max-width: 500px;
+        }
+
+        h2 { color: #b00020; font-size: 1.8rem; margin-bottom: 20px; text-shadow: 1px 1px 2px white; }
+
+        /* المربع اللامع */
+        input {
+            padding: 15px;
+            border-radius: 15px;
+            border: none;
+            text-align: center;
+            font-size: 1.2rem;
+            width: 80%;
+            outline: none;
+            box-shadow: 0 0 15px #ff4d6d;
+            animation: pulse 2s infinite;
+        }
+
+        @keyframes pulse {
+            0% { box-shadow: 0 0 5px #ff4d6d; }
+            50% { box-shadow: 0 0 25px #ff4d6d, 0 0 40px #ff85a1; }
+            100% { box-shadow: 0 0 5px #ff4d6d; }
+        }
+
+        button {
+            margin-top: 25px;
+            padding: 12px 35px;
+            font-size: 1.1rem;
+            font-weight: bold;
+            border-radius: 50px;
+            border: none;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        .btn-send { background: #ff4d6d; color: white; }
+        .btn-music { background: #ff0000; color: white; animation: shake 0.5s infinite; }
+        .btn-message { background: #4a90e2; color: white; display: none; margin-top: 20px; }
+
+        @keyframes shake {
+            0%, 100% { transform: rotate(0deg); }
+            25% { transform: rotate(3deg); }
+            75% { transform: rotate(-3deg); }
+        }
+
+        /* الصفحة الثانية */
+        #page2 { display: none; }
+        .big-m { font-size: 180px; color: white; margin: 0; font-family: serif; }
+        .quote { font-style: italic; font-weight: bold; color: black; font-size: 1.2rem; line-height: 1.5; }
+
+        /* شكل الفرمان */
+        .scroll-msg {
+            display: none;
+            background: #fff5e1;
+            border-left: 10px solid #8b4513;
+            border-right: 10px solid #8b4513;
+            padding: 30px;
+            margin-top: 30px;
+            border-radius: 5px;
+            text-align: justify;
+            font-weight: 900;
+            font-style: italic;
+            font-size: 1.1rem;
+            box-shadow: inset 0 0 50px rgba(0,0,0,0.1);
+        }
+    </style>
+</head>
+<body>
+
+    <div id="page1" class="container">
+        <h2>تاني احلي تاريخ عدي عليا ؟</h2>
+        <input type="text" id="passInput" placeholder="اليوم\الشهر\السنة">
+        <br>
+        <button class="btn-send" onclick="verify()">إرسال 💌</button>
+    </div>
+
+    <div id="page2" class="container" style="overflow-y: auto; max-height: 90vh;">
+        <h1 class="big-m">M</h1>
+        <p class="quote">
+            مهما قولت كلام كتير مش هقول كل اللي نفسي اقولهولك يا حبيبتي ❤️‍🩹 بس الاغنيه دي لخصت كل اللي جوايا يا نور عيني 🥰 .... بحبك 🩵🌚🥹
+        </p>
+        
+        <a href="https://vt.tiktok.com/ZSauoTVJ3/" target="_blank" onclick="revealBtn()">
+            <button class="btn-music">دوسي هنا يا روحي 💗</button>
+        </a>
+
+        <button id="msgBtn" class="btn-message" onclick="showFinalMsg()">ماسدج نونو من حبيبك 😍</button>
+
+        <div id="farman" class="scroll-msg">
+            اخيرا وصلنا لليوم اللي منه بدات اجمل قصه حب او بمعني اصح اللي عرفت منه معني الحب علي ايدك يا روح قلبي ... سنه عدت بكل اللي فيها حصل فيها حاجات كتييير منها الحلو و الوحش بس الحلو اكتر طبعا ده كفايه اننا سوا واهالينا عارفه يا نن عين جوزك يا قمر ... اخيرا بدايه من انهارده معدناش هنعمل حاجه لاول مره سوا كل حاجه هتعدي هيبقا عملناها السنه الفاتت سوا يا حبيبت قلبي .. انت هديه ربنا ليا يا مريومتي يا عثل 🥰 ربنا يديمك نعمه في حياتي يا حياتي كلها يا اجمل بنوته ف الدنيا كلها ❤️... بحبك يا ست البنات 🩵🌚🥹
+        </div>
+    </div>
+
+    <script>
+        // قلوب في كل مكان
+        function hearts() {
+            const h = document.createElement('div');
+            h.classList.add('heart');
+            h.innerHTML = '❤️';
+            h.style.left = Math.random() * 100 + 'vw';
+            h.style.animationDuration = Math.random() * 2 + 3 + 's';
+            document.body.appendChild(h);
+            setTimeout(() => h.remove(), 4000);
+        }
+        setInterval(hearts, 200);
+
+        function verify() {
+            const input = document.getElementById('passInput').value;
+            // بيقبل التاريخ بالسلاش العادية أو المائلة
+            if (input === "2025/2/2" || input === "2025\\2\\2") {
+                alert("اشطر بنوته ف الدنيا يتي يتي 😍");
+                document.getElementById('page1').style.display = 'none';
+                document.getElementById('page2').style.display = 'block';
+            } else {
+                alert("جربي تاني يا قلب بابي 😘");
+            }
+        }
+
+        function revealBtn() {
+            // الزرار يظهر بعد الضغط على لينك الأغنية بـ ثانية
+            setTimeout(() => {
+                document.getElementById('msgBtn').style.display = 'inline-block';
+            }, 1000);
+        }
+
+        function showFinalMsg() {
+            document.getElementById('farman').style.display = 'block';
+            // تمرير تلقائي للأسفل عشان تشوف الرسالة
+            document.getElementById('page2').scrollTo({ top: 1000, behavior: 'smooth' });
+        }
+    </script>
+</body>
+</html>
